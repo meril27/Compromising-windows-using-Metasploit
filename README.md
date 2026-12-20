@@ -26,6 +26,7 @@ Open terminal and try execute some kali linux commands
 Find the attackers ip address using ifconfig
 ## OUTPUT:
 
+<img width="1308" height="768" alt="image" src="https://github.com/user-attachments/assets/1d3cdd55-c7f7-4d28-a8c6-de38851055ac" />
 
 
 Create a malicious executable file fun.exe using msfvenom command
