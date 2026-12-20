@@ -28,7 +28,6 @@ Find the attackers ip address using ifconfig
 
 <img width="1080" height="634" alt="Gemini_Generated_Image_1ee5283b3b7021d9 (1)" src="https://github.com/user-attachments/assets/84968e80-5944-4b3c-9f7c-c6a063282bde" />
 
-## STARTING METASPLOIT:
 ## OUTPUT
 
 <img width="1806" height="854" alt="image" src="https://github.com/user-attachments/assets/8cdbb06e-953f-4afc-9191-63082ac7ac84" />
